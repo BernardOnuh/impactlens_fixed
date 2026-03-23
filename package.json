@@ -1,0 +1,34 @@
+{
+  "name": "impactlens",
+  "version": "1.0.0",
+  "description": "Autonomous public goods grant evaluation API — scores projects across GitHub, onchain, sentiment, and grant text, then recommends a grant amount. Exposes both REST and MCP interfaces for agent-to-agent use.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "mcp": "node mcp.js",
+    "dev": "node --watch src/index.js",
+    "bot": "node bot.js",
+    "start:all": "node -e \"require('./src/index.js'); require('./src/telegramBot.js');\""
+  },
+  "keywords": [
+    "public-goods",
+    "grants",
+    "octant",
+    "mcp",
+    "ai-agent",
+    "evaluation"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "@modelcontextprotocol/sdk": "^1.27.1",
+    "axios": "^1.7.0",
+    "cors": "^2.8.6",
+    "dotenv": "^16.0.0",
+    "express": "^4.18.0",
+    "node-telegram-bot-api": "^0.67.0",
+    "swagger-jsdoc": "^6.2.8",
+    "swagger-ui-express": "^5.0.1"
+  }
+}
